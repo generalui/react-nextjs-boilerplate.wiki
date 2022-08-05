@@ -1,13 +1,3 @@
 Aug 5th, 
 
-Web dev luncheon - Meeting 0
-
-* How can it be used on future projects?
-* How can we invest time into it? 
-* Other fullstack react frameworks worth considering as a starting point
-  * Redwood js 
-  * Blitz js 
-
-* Formalizing guidelines around using the starter
-  * Take a feature add a feature
-  * Be a good community member
+[Web dev luncheon notes - Meeting 0](https://docs.google.com/document/d/1zny93ylRFSulzj89air43DeghrApxhn891N1V64-Hd4/edit)
